@@ -1,0 +1,38 @@
+[gd_scene load_steps=2 format=3 uid="uid://dv82v16ey34w0"]
+
+[ext_resource type="Script" uid="uid://bc46jl4eonxcr" path="res://scripts/BattleUI.gd" id="1_d17lq"]
+
+[node name="BattleUI" type="CanvasLayer"]
+script = ExtResource("1_d17lq")
+
+[node name="AttackButton" type="Button" parent="."]
+offset_left = 50.0
+offset_top = 620.0
+offset_right = 150.0
+offset_bottom = 670.0
+text = "Attack"
+
+[node name="ResultLabel" type="Label" parent="."]
+visible = false
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -20.0
+offset_top = -22.5
+offset_right = 20.0
+offset_bottom = 22.5
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_font_sizes/font_size = 32
+text = "\"\""
+
+[node name="RestartButton" type="Button" parent="."]
+visible = false
+offset_left = 565.0
+offset_top = 400.0
+offset_right = 715.0
+offset_bottom = 450.0
+text = "Reset
+"
