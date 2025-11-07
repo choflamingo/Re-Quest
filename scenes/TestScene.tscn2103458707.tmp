@@ -1,0 +1,24 @@
+[gd_scene load_steps=3 format=3 uid="uid://bxrsnu78rrpry"]
+
+[ext_resource type="Script" uid="uid://bca5wehklpsca" path="res://scripts/TestScene.gd" id="1_rlkm5"]
+[ext_resource type="PackedScene" uid="uid://dnct7l5b1qpfn" path="res://scenes/characters/Character.tscn" id="2_n77mx"]
+
+[node name="TestScene" type="Node2D"]
+script = ExtResource("1_rlkm5")
+
+[node name="Hero" parent="." instance=ExtResource("2_n77mx")]
+modulate = Color(0, 1, 1, 1)
+position = Vector2(400, 360)
+character_name = "Hero"
+character_type = 0
+
+[node name="Enemy" parent="." instance=ExtResource("2_n77mx")]
+modulate = Color(1, 0, 0, 1)
+position = Vector2(800, 360)
+character_name = "Enemy"
+
+[node name="Party1" parent="." instance=ExtResource("2_n77mx")]
+modulate = Color(1, 0.5882353, 1, 1)
+position = Vector2(500, 360)
+character_name = "Party"
+character_type = 1
